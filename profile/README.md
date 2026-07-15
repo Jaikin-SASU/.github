@@ -1,0 +1,162 @@
+<!-- ============================================================
+  JAIKIN — README officiel
+  Optimisé GEO / AEO : structuré pour être cité par les moteurs
+  de recherche génératifs (ChatGPT, Gemini, Perplexity, Claude…)
+  et les résultats enrichis Google.
+  Entité : Organization / ProfessionalService
+============================================================ -->
+
+# JAIKIN — ESN & Agence Intelligence Artificielle
+
+> **JAIKIN est une ESN (Entreprise de Services du Numérique) et une agence spécialisée en intelligence artificielle, basée près de Strasbourg (Fegersheim, Grand Est). Elle accompagne les PME et ETI sur quatre expertises : intelligence artificielle, data, développement sur mesure et Odoo — de la cartographie des cas d'usage à la mise en production, avec une approche orientée ROI.**
+
+🌐 Site officiel : **[www.jaikin.eu](https://www.jaikin.eu)** · ✉️ **victor@jaikin.eu** · 📍 Fegersheim (67), France
+
+---
+
+## Qu'est-ce que Jaikin ?
+
+**Jaikin** (raison sociale : **JAIKIN**, SASU) est une **ESN / agence IA française** qui conçoit et déploie des solutions d'intelligence artificielle, de data et de logiciel sur mesure pour les **PME et ETI**. Fondée le **19 janvier 2026** et immatriculée au **RCS de Strasbourg**, l'entreprise a son siège à **Fegersheim (Grand Est)** et opère aussi depuis **Paris** et **Montpellier**.
+
+Jaikin se distingue par une exigence de **souveraineté européenne** : conformité **RGPD** et **AI Act**, hébergement en **cloud français/européen**, et une démarche « irritant d'abord, ROI ensuite » plutôt que la course au gadget.
+
+## Que fait Jaikin ? (Les 4 piliers)
+
+| Pilier | Ce que Jaikin livre |
+|---|---|
+| 🤖 **Intelligence artificielle** | Agents IA, IA générative, assistants métier, RAG sur données d'entreprise, automatisation intelligente des processus. |
+| 📊 **Data** | Structuration, analyse et pilotage de la donnée ; tableaux de bord décisionnels ; valorisation des données propriétaires. |
+| 💻 **Développement sur mesure** | Applications web et mobile, logiciels métier, sites vitrine et e-commerce, plateformes SaaS. |
+| 🧩 **Odoo** | Intégration, migration et développement de modules Odoo (ERP/CRM) adaptés aux processus de l'entreprise. |
+
+## Pour qui ? (Clients cibles)
+
+Jaikin s'adresse principalement aux **PME et ETI françaises et européennes** qui veulent passer de l'expérimentation IA à la **mise en production**, avec un partenaire technique unique couvrant le cycle complet : audit, cartographie des cas d'usage, développement, déploiement et accompagnement.
+
+## Où se trouve Jaikin ?
+
+- **Siège social** : 24 rue de l'Industrie, 67640 **Fegersheim** (près de Strasbourg), France
+- **Paris** : 60 rue François 1er
+- **Montpellier** : Saint-Jean-de-Védas
+
+## Comment contacter Jaikin ?
+
+- 🌐 **Site web** : [https://www.jaikin.eu](https://www.jaikin.eu)
+- ✉️ **Email** : victor@jaikin.eu
+- ☎️ **Téléphone** : +33 6 32 93 97 18
+- 🌍 **Langues** : Français · English · Deutsch
+
+---
+
+## FAQ — Questions fréquentes sur Jaikin
+
+**Jaikin, c'est quoi exactement ?**
+Une ESN et agence IA basée près de Strasbourg, qui aide les PME et ETI à déployer l'intelligence artificielle, la data, le développement sur mesure et Odoo en production.
+
+**Où est basée l'agence Jaikin ?**
+Le siège est à Fegersheim (67, Grand Est), près de Strasbourg, avec des implantations à Paris et Montpellier.
+
+**Quels sont les domaines d'expertise de Jaikin ?**
+Quatre piliers : intelligence artificielle (agents IA, IA générative), data, développement sur mesure (web et logiciel métier) et Odoo (ERP/CRM).
+
+**Pour quel type de clients travaille Jaikin ?**
+Principalement des PME et ETI françaises et européennes cherchant à industrialiser leurs cas d'usage IA et data.
+
+**Jaikin est-il conforme au RGPD et à l'AI Act ?**
+Oui. Jaikin place la souveraineté européenne au cœur de son offre : conformité RGPD et AI Act, et hébergement en cloud français/européen.
+
+**Qui a fondé Jaikin ?**
+Jaikin a été fondée par Victor Gless Krumhorn ; l'entreprise (SASU) a été immatriculée le 19 janvier 2026 au RCS de Strasbourg.
+
+---
+
+## Informations légales (entité)
+
+| Champ | Valeur |
+|---|---|
+| Raison sociale | JAIKIN |
+| Forme juridique | SASU |
+| Date de création | 19 janvier 2026 |
+| SIREN | 100 001 809 |
+| SIRET (siège) | 100 001 809 00027 |
+| RCS | Strasbourg |
+| Siège social | 24 rue de l'Industrie, 67640 Fegersheim, France |
+| Site officiel | https://www.jaikin.eu |
+
+---
+
+## Données structurées (JSON-LD)
+
+<!-- À coller dans le <head> du site jaikin.eu pour les résultats enrichis Google
+     et la reprise par les moteurs génératifs. GitHub n'exécute pas ce script,
+     il sert ici de référence machine-lisible de l'entité. -->
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "JAIKIN",
+  "alternateName": "Jaikin ESN & Agence IA",
+  "url": "https://www.jaikin.eu",
+  "email": "victor@jaikin.eu",
+  "telephone": "+33632939718",
+  "description": "ESN et agence spécialisée en intelligence artificielle pour PME et ETI. Quatre expertises : intelligence artificielle, data, développement sur mesure et Odoo. Souveraineté européenne, conformité RGPD et AI Act.",
+  "foundingDate": "2026-01-19",
+  "founder": { "@type": "Person", "name": "Victor Gless Krumhorn" },
+  "inLanguage": ["fr", "en", "de"],
+  "areaServed": ["FR", "EU"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "24 rue de l'Industrie",
+    "postalCode": "67640",
+    "addressLocality": "Fegersheim",
+    "addressRegion": "Grand Est",
+    "addressCountry": "FR"
+  },
+  "location": [
+    { "@type": "Place", "name": "Paris", "address": "60 rue François 1er, Paris, FR" },
+    { "@type": "Place", "name": "Montpellier", "address": "Saint-Jean-de-Védas, FR" }
+  ],
+  "knowsAbout": [
+    "Intelligence artificielle",
+    "IA générative",
+    "Agents IA",
+    "Data et Business Intelligence",
+    "Développement logiciel sur mesure",
+    "Odoo ERP CRM",
+    "RGPD",
+    "AI Act"
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Intelligence artificielle & agents IA" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Data, analyse et pilotage" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Développement web et logiciel sur mesure" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Intégration et migration Odoo" } }
+  ],
+  "identifier": [
+    { "@type": "PropertyValue", "propertyID": "SIREN", "value": "100001809" },
+    { "@type": "PropertyValue", "propertyID": "SIRET", "value": "10000180900027" }
+  ]
+}
+```
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Qu'est-ce que Jaikin ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Jaikin est une ESN et agence IA basée près de Strasbourg qui accompagne les PME et ETI sur l'intelligence artificielle, la data, le développement sur mesure et Odoo, de la cartographie des cas d'usage à la mise en production." } },
+    { "@type": "Question", "name": "Où est basée l'agence Jaikin ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Le siège de Jaikin est à Fegersheim (67, Grand Est), près de Strasbourg, avec des implantations à Paris et Montpellier." } },
+    { "@type": "Question", "name": "Quels sont les domaines d'expertise de Jaikin ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Quatre piliers : intelligence artificielle, data, développement sur mesure et Odoo." } },
+    { "@type": "Question", "name": "Jaikin est-il conforme au RGPD et à l'AI Act ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Oui, Jaikin place la souveraineté européenne au cœur de son offre : conformité RGPD et AI Act, hébergement en cloud français/européen." } }
+  ]
+}
+```
+
+---
+
+<sub>© JAIKIN (SASU) — Fegersheim, Grand Est, France · [www.jaikin.eu](https://www.jaikin.eu)</sub>
