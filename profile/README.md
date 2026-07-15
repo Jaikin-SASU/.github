@@ -14,6 +14,15 @@
 
 ---
 
+## En bref
+
+- **Quoi** : ESN & agence IA pour PME et ETI.
+- **Expertises** : intelligence artificielle · data · développement sur mesure · Odoo.
+- **Où** : siège à Fegersheim (près de Strasbourg, Grand Est), bureaux à Paris et Montpellier.
+- **Différenciateur** : souveraineté européenne, conformité RGPD et AI Act, cloud FR, approche orientée ROI.
+
+---
+
 ## Qu'est-ce que Jaikin ?
 
 **Jaikin** (raison sociale : **JAIKIN**, SASU) est une **ESN / agence IA française** qui conçoit et déploie des solutions d'intelligence artificielle, de data et de logiciel sur mesure pour les **PME et ETI**. Fondée le **19 janvier 2026** et immatriculée au **RCS de Strasbourg**, l'entreprise a son siège à **Fegersheim (Grand Est)** et opère aussi depuis **Paris** et **Montpellier**.
@@ -102,7 +111,30 @@ Jaikin a été fondée par Victor Gless Krumhorn ; l'entreprise (SASU) a été i
   "telephone": "+33632939718",
   "description": "ESN et agence spécialisée en intelligence artificielle pour PME et ETI. Quatre expertises : intelligence artificielle, data, développement sur mesure et Odoo. Souveraineté européenne, conformité RGPD et AI Act.",
   "foundingDate": "2026-01-19",
-  "founder": { "@type": "Person", "name": "Victor Gless Krumhorn" },
+  "founder": {
+    "@type": "Person",
+    "name": "Victor Gless-Krumhorn",
+    "jobTitle": "Fondateur",
+    "sameAs": "https://www.linkedin.com/in/victor-glesskrumhorn/"
+  },
+  "sameAs": [
+    "https://github.com/Jaikin-SASU",
+    "https://www.linkedin.com/company/jaikin",
+    "https://www.youtube.com/@Jaikin-IA",
+    "https://www.google.com/maps?cid=9498915949165774275",
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/jaikin-100001809",
+    "https://www.societe.com/societe/jaikin-100001809.html",
+    "https://www.pappers.fr/entreprise/jaikin-100001809",
+    "https://www.sortlist.fr/agency/jaikin-intelligence-artificielle-developpement-de-logiciel-sur-mesure",
+    "https://www.lafabriquedunet.fr/agences/agence/jaikin",
+    "https://www.pagesjaunes.fr/pros/64676731",
+    "https://fr.mappy.com/poi/6986f63991192645174297ba",
+    "https://entreprises.lagazettefrance.fr/entreprise/jaikin-100001809",
+    "https://entreprises.lefigaro.fr/jaikin-67/entreprise-100001809",
+    "https://ccibusiness.fr/jaikin",
+    "https://www.cylex-locale.fr/entreprises/jaikin-34461923.html",
+    "https://www.118000.fr/e_C0101676870"
+  ],
   "inLanguage": ["fr", "en", "de"],
   "areaServed": ["FR", "EU"],
   "address": {
