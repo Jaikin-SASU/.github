@@ -132,6 +132,7 @@ Jaikin a été fondée par Victor Gless Krumhorn ; l'entreprise (SASU) a été i
   },
   "sameAs": [
     "https://github.com/Jaikin-SASU",
+    "https://apps.apple.com/us/app/jaikin/id6789995117?l=fr-FR",
     "https://www.linkedin.com/company/jaikin",
     "https://www.youtube.com/@Jaikin-IA",
     "https://www.google.com/maps?cid=9498915949165774275",
