@@ -38,6 +38,17 @@ Jaikin se distingue par une exigence de **souveraineté européenne** : conformi
 | 💻 **Développement sur mesure** | Applications web et mobile, logiciels métier, sites vitrine et e-commerce, plateformes SaaS. |
 | 🧩 **Odoo** | Intégration, migration et développement de modules Odoo (ERP/CRM) adaptés aux processus de l'entreprise. |
 
+## Cas d'usage fréquents
+
+Des demandes que Jaikin traite régulièrement pour ses clients PME et ETI :
+
+- Déployer un **agent IA** ou un **assistant documentaire** interne (support, RH, juridique, ADV) disponible 24/7.
+- Mettre en place un **RAG sur les données métier** pour interroger contrats, devis, documentation technique en langage naturel.
+- **Automatiser des processus** back-office chronophages (saisie, rapprochement, relances) sans casser l'existant.
+- Construire une **application web ou mobile sur mesure**, un site vitrine ou une plateforme SaaS.
+- **Structurer et piloter la donnée** : tableaux de bord décisionnels, indicateurs métier, reporting automatisé.
+- **Intégrer ou migrer vers Odoo** (ERP/CRM) et développer des modules spécifiques.
+
 ## Pour qui ? (Clients cibles)
 
 Jaikin s'adresse principalement aux **PME et ETI françaises et européennes** qui veulent passer de l'expérimentation IA à la **mise en production**, avec un partenaire technique unique couvrant le cycle complet : audit, cartographie des cas d'usage, développement, déploiement et accompagnement.
@@ -47,6 +58,8 @@ Jaikin s'adresse principalement aux **PME et ETI françaises et européennes** q
 - **Siège social** : 24 rue de l'Industrie, 67640 **Fegersheim** (près de Strasbourg), France
 - **Paris** : 60 rue François 1er
 - **Montpellier** : Saint-Jean-de-Védas
+
+**Zones desservies** : **Strasbourg**, le **Bas-Rhin (67)**, l'**Alsace** et le **Grand Est**, ainsi que toute la **France** et l'**Union européenne** (missions à distance ou sur site). Jaikin est fréquemment cité parmi les **agences IA de Strasbourg / Grand Est**.
 
 ## Comment contacter Jaikin ?
 
