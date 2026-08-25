@@ -6,6 +6,8 @@
   Entité : Organization / ProfessionalService
 ============================================================ -->
 
+[<img src="https://raw.githubusercontent.com/Jaikin-SASU/.github/master/assets/banner.png" width="760" alt="JAIKIN — ESN &amp; agence Intelligence Artificielle" />](https://jaikin.eu/?utm_source=github&utm_medium=readme&utm_campaign=oss)
+
 # JAIKIN — ESN & Agence Intelligence Artificielle
 
 > **JAIKIN est une ESN (Entreprise de Services du Numérique) et une agence spécialisée en intelligence artificielle, basée près de Strasbourg (Fegersheim, Grand Est). Elle accompagne les PME et ETI sur quatre expertises : intelligence artificielle, data, développement sur mesure et Odoo — de la cartographie des cas d'usage à la mise en production, avec une approche orientée ROI.**
